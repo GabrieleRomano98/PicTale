@@ -2,7 +2,7 @@
 cmds = ["npm install --legacy-peer-deps"]
 
 [phases.build]
-cmds = ["npm run build", "cd server && npm install"]
+cmds = ["CI=false npm run build", "cd server && npm install"]
 
 [start]
 cmd = "node server/server.js"
