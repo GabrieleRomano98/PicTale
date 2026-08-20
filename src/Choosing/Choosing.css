@@ -1,0 +1,58 @@
+.choosing {
+  text-align: -webkit-center;
+}
+
+.caption {
+  width: fit-content;
+  padding: 3px 20px;
+  background: linear-gradient(90deg, #FFE4C8 50%, #C49F6D 100%);
+  border-radius: 5px;
+  border: solid 1px;
+  box-shadow:-3px 3px 5px rgba(0, 0, 0, 0.5);
+  margin: 5px;
+  min-width: 70%;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0 20px;
+  min-height: 47vh;
+  position: relative;
+}
+
+.card {
+  aspect-ratio: 0.57;
+  background-size: cover;
+  height: 47vh;
+  border-radius: 5%;
+  border: solid white;
+  box-shadow: -9px 7px 10px rgba(0, 0, 0, 0.4);
+}
+
+.turn-results {
+  background-color: rgba(0, 0, 0, 0.6);
+  box-shadow: none;
+  position:absolute;
+  z-index: 1;
+  color: white;
+}
+
+.owner {
+  color: var(--light-green);
+  margin-bottom: 8px;
+}
+
+.carousel-indicators {
+  margin: 0 !important;
+}
+
+.hint {
+  background-color: rgba(0, 0, 0, 0.2);
+  max-width: fit-content;
+  color: white;
+  border-radius: 10px;
+  padding: 0 10px;
+  margin: 5px;
+}
