@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: pictale
+    runtime: node
+    buildCommand: npm ci --legacy-peer-deps && npm --prefix server ci --omit=dev && CI=false npm run build
+    startCommand: npm run server
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true

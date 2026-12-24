@@ -87,6 +87,23 @@ env_variables:
   SESSION_SECRET: "your-secure-random-session-secret-here"
 ```
 
+## Render Deployment
+
+This repository includes a `render.yaml` Blueprint for deploying the frontend and
+API as one Node.js web service.
+
+1. Push the repository to GitHub.
+2. In the Render Dashboard, choose **New** > **Blueprint**, connect the repository,
+   and apply the `render.yaml` configuration.
+3. Render installs the frontend and server dependencies, builds the React app,
+   and starts the Express server. `NODE_ENV` is set to `production`, and Render
+   generates `SESSION_SECRET` for the service.
+4. Open the service URL when the deployment is live.
+
+Game rooms and sessions are stored in process memory. They are lost when the
+service restarts and are not shared between multiple instances, so this setup
+should run as a single instance and is best suited to small or temporary games.
+
 ## Project Structure
 
 ```
