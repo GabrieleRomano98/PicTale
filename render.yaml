@@ -2,6 +2,7 @@ services:
   - type: web
     name: pictale
     runtime: node
+    plan: free
     buildCommand: npm ci --legacy-peer-deps && npm --prefix server ci --omit=dev && CI=false npm run build
     startCommand: npm run server
     healthCheckPath: /
